@@ -4,8 +4,8 @@ test_cases:
     FRONTIER_TP_RL: null
   response: '76304620E2800'
 - expected_values:
-    FRONTIER_TP_RL: 27.75
-  response: 76304620E286F
+    FRONTIER_TP_RL: 27.5
+  response: 76304620E286E
 - expected_values:
     FRONTIER_TP_RL: 39.5
   response: 76304620E289E
