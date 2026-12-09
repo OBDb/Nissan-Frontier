@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221117|din=C0,dout=81
+test_cases:
+- expected_values:
+    FRONTIER_LOAD_1117: 9.41176
+  response: '7E80462111718'
+- expected_values:
+    FRONTIER_LOAD_1117: 65.88235
+  response: 7E804621117A8

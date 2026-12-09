@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221114|din=C0
+test_cases:
+- expected_values:
+    FRONTIER_FLI_1114: 22.7451
+  response: 7E8046211143A
+- expected_values:
+    FRONTIER_FLI_1114: 23.13725
+  response: 7E8046211143B
+- expected_values:
+    FRONTIER_FLI_1114: 23.52941
+  response: 7E8046211143C
+- expected_values:
+    FRONTIER_FLI_1114: 23.92157
+  response: 7E8046211143D

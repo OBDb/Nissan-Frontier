@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22122A|din=C0
+test_cases:
+- expected_values:
+    FRONTIER_CRUISE_SET_VSS: 0
+  response: 7E80562122A0000
+- expected_values:
+    FRONTIER_CRUISE_SET_VSS: 28.63125
+  response: 7E80562122A01FD
+- expected_values:
+    FRONTIER_CRUISE_SET_VSS: 103.10625
+  response: 7E80562122A0729
