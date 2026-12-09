@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221178|din=C0
+test_cases:
+- expected_values:
+    FRONTIER_FAN_DUTY: 0
+  response: '7E80462117800'
+- expected_values:
+    FRONTIER_FAN_DUTY: 36
+  response: '7E80462117824'
+- expected_values:
+    FRONTIER_FAN_DUTY: 40
+  response: '7E80462117828'

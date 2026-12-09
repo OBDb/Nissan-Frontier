@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22114E|din=C0
+test_cases:
+- expected_values:
+    FRONTIER_AF_ALPHA_B1: 16.47059
+  response: 7E80462114E2A
+- expected_values:
+    FRONTIER_AF_ALPHA_B1: 25.4902
+  response: 7E80462114E41

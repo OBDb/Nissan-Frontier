@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221125|din=C0,dout=81
+test_cases:
+- expected_values:
+    FRONTIER_LTFT_B1_1125: -6
+  response: 7E8046211255E
+- expected_values:
+    FRONTIER_LTFT_B1_1125: -5
+  response: 7E8046211255F
+- expected_values:
+    FRONTIER_LTFT_B1_1125: -4
+  response: '7E80462112560'
+- expected_values:
+    FRONTIER_LTFT_B1_1125: -2
+  response: '7E80462112562'
+- expected_values:
+    FRONTIER_LTFT_B1_1125: -1
+  response: '7E80462112563'

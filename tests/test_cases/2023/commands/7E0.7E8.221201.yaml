@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221201
+test_cases:
+- expected_values:
+    FRONTIER_CURRENT_RPM: 650
+  response: '7E8056212010034'
+- expected_values:
+    FRONTIER_CURRENT_RPM: 2012.5
+  response: 7E80562120100A1

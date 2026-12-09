@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221210|din=C0,dout=81
+test_cases:
+- expected_values:
+    FRONTIER_VOLTAGE_MEASURED_THROTTLE_TRACK_2: 0.595
+  response: '7E8056212100077'
+- expected_values:
+    FRONTIER_VOLTAGE_MEASURED_THROTTLE_TRACK_2: 1.26
+  response: 7E80562121000FC

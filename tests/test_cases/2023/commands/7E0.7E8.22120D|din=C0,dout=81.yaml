@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22120D|din=C0,dout=81
+test_cases:
+- expected_values:
+    FRONTIER_PEDAL_POTENTIOMETER_TRACK_1_V: 0.765
+  response: 7E80562120D0099
+- expected_values:
+    FRONTIER_PEDAL_POTENTIOMETER_TRACK_1_V: 1.255
+  response: 7E80562120D00FB
+- expected_values:
+    FRONTIER_PEDAL_POTENTIOMETER_TRACK_1_V: 1.305
+  response: 7E80562120D0105
