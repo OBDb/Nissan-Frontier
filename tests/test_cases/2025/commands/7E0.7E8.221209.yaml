@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221209
+test_cases:
+- expected_values:
+    FRONTIER_MAF: 3.22
+  response: '7E8056212090142'
+- expected_values:
+    FRONTIER_MAF: 15.3
+  response: 7E80562120905FA
+- expected_values:
+    FRONTIER_MAF: 33.31
+  response: 7E8056212090D03
+- expected_values:
+    FRONTIER_MAF: 41.74
+  response: 7E805621209104E
