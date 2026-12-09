@@ -4,8 +4,8 @@ test_cases:
     FRONTIER_CRUISE_SET_VSS: 0
   response: 7E80562122A0000
 - expected_values:
-    FRONTIER_CRUISE_SET_VSS: 28.18125
-  response: 7E80562122A01F5
-- expected_values:
     FRONTIER_CRUISE_SET_VSS: 58.1625
   response: 7E80562122A040A
+- expected_values:
+    FRONTIER_CRUISE_SET_VSS: 71.60625
+  response: 7E80562122A04F9
