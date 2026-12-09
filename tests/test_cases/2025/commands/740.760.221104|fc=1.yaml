@@ -4,5 +4,5 @@ test_cases:
     FRONTIER_ABS_RL_VSS: 0
   response: '7600462110400'
 - expected_values:
-    FRONTIER_ABS_RL_VSS: 61
-  response: 760046211043D
+    FRONTIER_ABS_RL_VSS: 67
+  response: '7600462110443'

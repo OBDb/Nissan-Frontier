@@ -10,5 +10,5 @@ test_cases:
     FRONTIER_MAF: 33.31
   response: 7E8056212090D03
 - expected_values:
-    FRONTIER_MAF: 41.74
-  response: 7E805621209104E
+    FRONTIER_MAF: 45.15
+  response: 7E80562120911A3
