@@ -4,5 +4,5 @@ test_cases:
     FRONTIER_CAM_ADV_ANG: 2
   response: '7E80462113584'
 - expected_values:
-    FRONTIER_CAM_ADV_ANG: 41.5
-  response: 7E804621135D3
+    FRONTIER_CAM_ADV_ANG: 46.5
+  response: 7E804621135DD
