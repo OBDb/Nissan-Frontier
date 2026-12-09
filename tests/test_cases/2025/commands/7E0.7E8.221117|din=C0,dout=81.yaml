@@ -4,5 +4,5 @@ test_cases:
     FRONTIER_LOAD_1117: 9.01961
   response: '7E80462111717'
 - expected_values:
-    FRONTIER_LOAD_1117: 56.86275
-  response: '7E80462111791'
+    FRONTIER_LOAD_1117: 74.11765
+  response: 7E804621117BD
