@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221114|din=C0
+test_cases:
+- expected_values:
+    FRONTIER_FLI_1114: 17.64706
+  response: 7E8046211142D
+- expected_values:
+    FRONTIER_FLI_1114: 18.03922
+  response: 7E8046211142E
+- expected_values:
+    FRONTIER_FLI_1114: 18.82353
+  response: '7E80462111430'
+- expected_values:
+    FRONTIER_FLI_1114: 22.35294
+  response: '7E80462111439'
+- expected_values:
+    FRONTIER_FLI_1114: 24.70588
+  response: 7E8046211143F
+- expected_values:
+    FRONTIER_FLI_1114: 26.27451
+  response: '7E80462111443'
+- expected_values:
+    FRONTIER_FLI_1114: 27.05882
+  response: '7E80462111445'
+- expected_values:
+    FRONTIER_FLI_1114: 27.45098
+  response: '7E80462111446'
+- expected_values:
+    FRONTIER_FLI_1114: 27.84314
+  response: '7E80462111447'

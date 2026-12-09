@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221111
+test_cases:
+- expected_values:
+    FRONTIER_FUEL_T_7E0: 18
+  response: '7E80462111144'
+- expected_values:
+    FRONTIER_FUEL_T_7E0: 19
+  response: '7E80462111145'
+- expected_values:
+    FRONTIER_FUEL_T_7E0: 20
+  response: '7E80462111146'
+- expected_values:
+    FRONTIER_FUEL_T_7E0: 21
+  response: '7E80462111147'
+- expected_values:
+    FRONTIER_FUEL_T_7E0: 22
+  response: '7E80462111148'
+- expected_values:
+    FRONTIER_FUEL_T_7E0: 23
+  response: '7E80462111149'
+- expected_values:
+    FRONTIER_FUEL_T_7E0: 24
+  response: 7E8046211114A
