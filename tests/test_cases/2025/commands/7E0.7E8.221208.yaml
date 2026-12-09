@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221208
+test_cases:
+- expected_values:
+    FRONTIER_FUEL_BASE_WIDTH: 0.52344
+  response: '7E8056212080430'
+- expected_values:
+    FRONTIER_FUEL_BASE_WIDTH: 0.62451
+  response: 7E80562120804FF
+- expected_values:
+    FRONTIER_FUEL_BASE_WIDTH: 0.87646
+  response: '7E8056212080703'
+- expected_values:
+    FRONTIER_FUEL_BASE_WIDTH: 3.15186
+  response: '7E8056212081937'

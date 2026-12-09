@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221101|din=C0,dout=81
+test_cases:
+- expected_values:
+    FRONTIER_ECT_1101: 50
+  response: '7E80462110164'
+- expected_values:
+    FRONTIER_ECT_1101: 101
+  response: '7E80462110197'
