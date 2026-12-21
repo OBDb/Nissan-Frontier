@@ -4,5 +4,5 @@ test_cases:
     TP: 1.96078
   response: '7E803411105'
 - expected_values:
-    TP: 81.56863
-  response: 7E8034111D0
+    TP: 89.41176
+  response: 7E8034111E4
