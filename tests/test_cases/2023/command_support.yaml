@@ -180,6 +180,7 @@ supported_commands_by_ecu:
   - 0142:VPWR
   - 0145:TP_R
   - 0147:TP_B
+  - 7E1.7E9.0111
 unsupported_commands_by_ecu:
   "743":
   - 743.763.2101|fc=1,f=2022-:FRONTIER_MTR_ODO
@@ -233,7 +234,6 @@ unsupported_commands_by_ecu:
   - 7E1.7E9.010C
   - 7E1.7E9.010D
   - 7E1.7E9.010F
-  - 7E1.7E9.0111
   - 7E1.7E9.011F
   - 7E1.7E9.0121
   - 7E1.7E9.0142
