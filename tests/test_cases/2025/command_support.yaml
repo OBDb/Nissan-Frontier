@@ -202,6 +202,8 @@ supported_commands_by_ecu:
   - 0145:TP_R
   - 0147:TP_B
   - 7E1.7E9.0105
+  - 7E1.7E9.010D
+  - 7E1.7E9.010F
 unsupported_commands_by_ecu:
   "743":
   - 743.763.2101|fc=1,f=2022-:FRONTIER_MTR_ODO
@@ -250,8 +252,6 @@ unsupported_commands_by_ecu:
   "7E1":
   - 7E1.7E9.0104
   - 7E1.7E9.010C
-  - 7E1.7E9.010D
-  - 7E1.7E9.010F
   - 7E1.7E9.0111
   - 7E1.7E9.0147
   - 7E1.7E9.2101|din=C0,dout=81:FRONTIER_ATF_T_VAR_1,FRONTIER_ATF_T_VAR_2,FRONTIER_OUTPUT_SPD,FRONTIER_TQ_CONV_SLIP,FRONTIER_TURBINE_SPD
